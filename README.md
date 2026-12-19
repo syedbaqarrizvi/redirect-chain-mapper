@@ -41,7 +41,7 @@ When a chain or temporary redirect ends on a working page, the `fix` column give
 
 ## Install
 
-Python 3.9 or newer.
+Python 3.10 or newer.
 
 ```bash
 git clone https://github.com/syedbaqarrizvi/redirect-chain-mapper.git
